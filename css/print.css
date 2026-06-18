@@ -1,0 +1,124 @@
+/* Print Stylesheet - Black & White Clean Layout */
+
+@media print {
+  /* Hide all interactive and layout chrome */
+  .sidebar,
+  .btn,
+  .reports-header-row,
+  .reports-filters-card,
+  #toast-container,
+  #modal-overlay,
+  .sidebar-logo,
+  .sidebar-nav,
+  .sidebar-footer {
+    display: none !important;
+  }
+
+  /* Reset main viewport margins */
+  body, html {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    font-family: 'DM Sans', sans-serif !important;
+  }
+
+  .app-container {
+    display: block !important;
+    min-height: auto !important;
+    width: auto !important;
+  }
+
+  .main-layout {
+    margin-left: 0 !important;
+    padding: 0 !important;
+    min-height: auto !important;
+    background-color: #ffffff !important;
+  }
+
+  #main-content {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  /* Renders the hidden header in reports */
+  .print-only {
+    display: block !important;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 1rem;
+  }
+
+  .print-only h1 {
+    font-size: 1.75rem;
+    color: #000000 !important;
+    margin-bottom: 0.25rem;
+  }
+
+  .print-only h3 {
+    font-size: 1.1rem;
+    color: #333333 !important;
+    margin-bottom: 0.5rem;
+  }
+
+  .print-only p {
+    font-size: 0.85rem;
+    color: #666666 !important;
+  }
+
+  /* Clean up tables for print */
+  .card, .reports-table-card {
+    border: none !important;
+    padding: 0 !important;
+    background: transparent !important;
+    margin-bottom: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .table-container {
+    overflow: visible !important;
+  }
+
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 0.85rem !important;
+  }
+
+  th, td {
+    padding: 10px 8px !important;
+    border-bottom: 1px solid #000000 !important;
+    color: #000000 !important;
+  }
+
+  th {
+    background-color: #f1f5f9 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    border-bottom: 2px solid #000000 !important;
+  }
+
+  tbody tr {
+    page-break-inside: avoid !important;
+  }
+
+  tbody tr:hover {
+    background-color: transparent !important;
+  }
+
+  /* Color overrides for print readability */
+  .text-danger {
+    color: #000000 !important;
+    font-weight: 700 !important;
+  }
+
+  .text-success {
+    color: #000000 !important;
+    font-weight: 700 !important;
+  }
+
+  .badge {
+    border: 1px solid #000000 !important;
+    background: transparent !important;
+    color: #000000 !important;
+    padding: 1px 4px !important;
+  }
+}

@@ -1,0 +1,249 @@
+/* Customers directory & Detail page styles */
+
+.customers-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.search-bar-container {
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.search-input-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--color-text-secondary);
+  pointer-events: none;
+}
+
+#customer-search {
+  width: 100%;
+  padding: 10px 12px 10px 42px;
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background-color: var(--color-bg);
+  transition: all var(--transition-fast);
+}
+
+#customer-search:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  background-color: var(--color-card);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+.table-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.actions-btn-group {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+/* Detail View Layout */
+.detail-header-nav {
+  margin-bottom: 1rem;
+}
+
+.customer-info-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+}
+
+.customer-profile-block {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.customer-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.customer-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.customer-meta h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  row-gap: 6px;
+}
+
+.meta-item {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.meta-item svg {
+  color: var(--color-text-secondary);
+  opacity: 0.7;
+}
+
+.card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Specific Transaction History items */
+.btn-danger-icon {
+  padding: 6px;
+  color: var(--color-text-secondary);
+  border-color: transparent;
+  transition: all var(--transition-fast);
+}
+
+.btn-danger-icon:hover {
+  color: var(--color-danger);
+  background-color: var(--color-danger-light);
+  border-color: var(--color-danger);
+}
+
+/* UPI amount input in modal styling */
+.upi-amount-field-container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 1.25rem;
+}
+
+.upi-amount-field-container input {
+  padding: 10px 12px;
+  font-size: 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  text-align: center;
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.upi-amount-field-container input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+.qr-code-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+  padding: 10px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.qr-code-wrapper img {
+  display: block;
+  max-width: 220px;
+  height: auto;
+}
+
+.upi-payment-details {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.upi-vpa-label {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.upi-vpa-label strong {
+  color: var(--color-text-primary);
+}
+
+/* Collapsing Meta on mobile */
+@media (max-width: 768px) {
+  .customer-info-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .customer-info-card .button-row {
+    width: 100%;
+    margin-top: 1rem;
+  }
+}
+
+/* Running Balance color */
+.running-balance {
+  color: var(--color-text-primary) !important;
+}
+
+/* WhatsApp reminder button */
+#btn-share-whatsapp {
+  background-color: #25D366 !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+}
+
+#btn-share-whatsapp:hover {
+  background-color: #128C7E !important;
+}
+
+/* UPI QR payment button */
+#btn-show-upi-qr {
+  background-color: var(--color-warning) !important;
+  color: var(--color-sidebar) !important;
+  border-color: transparent !important;
+}
+
+#btn-show-upi-qr:hover:not(:disabled) {
+  background-color: #d97706 !important;
+}
+
+#btn-show-upi-qr:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

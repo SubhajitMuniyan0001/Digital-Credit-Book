@@ -1,0 +1,151 @@
+/* Dashboard Page Styles */
+
+.dashboard-header {
+  margin-bottom: 2rem;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Stat Card specific additions */
+.stat-card {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Recent Transactions Card */
+.recent-transactions-card {
+  margin-bottom: 0;
+}
+
+.customer-link {
+  color: var(--color-text-primary);
+  transition: color var(--transition-fast);
+}
+
+.customer-link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+/* Top Debtors List */
+.top-debtors-card {
+  margin-bottom: 0;
+}
+
+.debtors-list-container {
+  margin-top: 1rem;
+}
+
+.debtors-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.debtor-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  transition: all var(--transition-fast);
+}
+
+.debtor-item:hover {
+  background-color: var(--color-card-hover);
+  border-color: var(--color-primary);
+  transform: translateX(4px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.debtor-rank {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+/* Highlight rank 1 in orange */
+.debtor-item:first-child .debtor-rank {
+  background-color: var(--color-danger);
+  color: #ffffff;
+}
+
+/* Highlight rank 2 in amber */
+.debtor-item:nth-child(2) .debtor-rank {
+  background-color: var(--color-warning);
+  color: var(--color-bg);
+}
+
+.debtor-info {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.debtor-name {
+  color: var(--color-text-primary);
+  font-size: 0.875rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color var(--transition-fast);
+}
+
+.debtor-name:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.debtor-phone {
+  font-size: 0.75rem;
+}
+
+.debtor-due {
+  font-size: 0.9rem;
+  margin-left: 8px;
+  text-align: right;
+  flex-shrink: 0;
+  color: var(--color-danger);
+}
+
+/* Responsive grid collapsing */
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .stat-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .stat-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
